@@ -1,0 +1,241 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\reksr\\source\\repos\\MAUIVERTER\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{99585823-6F6B-44B5-921B-23368066D0B2}|MAUIVERTER\\MAUIVERTER.csproj|c:\\users\\reksr\\source\\repos\\mauiverter\\mauiverter\\mvvm\\views\\converterview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{99585823-6F6B-44B5-921B-23368066D0B2}|MAUIVERTER\\MAUIVERTER.csproj|solutionrelative:mauiverter\\mvvm\\views\\converterview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99585823-6F6B-44B5-921B-23368066D0B2}|MAUIVERTER\\MAUIVERTER.csproj|c:\\users\\reksr\\source\\repos\\mauiverter\\mauiverter\\mvvm\\views\\menuview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{99585823-6F6B-44B5-921B-23368066D0B2}|MAUIVERTER\\MAUIVERTER.csproj|solutionrelative:mauiverter\\mvvm\\views\\menuview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99585823-6F6B-44B5-921B-23368066D0B2}|MAUIVERTER\\MAUIVERTER.csproj|c:\\users\\reksr\\source\\repos\\mauiverter\\mauiverter\\mvvm\\views\\converterview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99585823-6F6B-44B5-921B-23368066D0B2}|MAUIVERTER\\MAUIVERTER.csproj|solutionrelative:mauiverter\\mvvm\\views\\converterview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99585823-6F6B-44B5-921B-23368066D0B2}|MAUIVERTER\\MAUIVERTER.csproj|c:\\users\\reksr\\source\\repos\\mauiverter\\mauiverter\\mvvm\\views\\menuview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99585823-6F6B-44B5-921B-23368066D0B2}|MAUIVERTER\\MAUIVERTER.csproj|solutionrelative:mauiverter\\mvvm\\views\\menuview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99585823-6F6B-44B5-921B-23368066D0B2}|MAUIVERTER\\MAUIVERTER.csproj|c:\\users\\reksr\\source\\repos\\mauiverter\\mauiverter\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{99585823-6F6B-44B5-921B-23368066D0B2}|MAUIVERTER\\MAUIVERTER.csproj|solutionrelative:mauiverter\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99585823-6F6B-44B5-921B-23368066D0B2}|MAUIVERTER\\MAUIVERTER.csproj|c:\\users\\reksr\\source\\repos\\mauiverter\\mauiverter\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99585823-6F6B-44B5-921B-23368066D0B2}|MAUIVERTER\\MAUIVERTER.csproj|solutionrelative:mauiverter\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99585823-6F6B-44B5-921B-23368066D0B2}|MAUIVERTER\\MAUIVERTER.csproj|c:\\users\\reksr\\source\\repos\\mauiverter\\mauiverter\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{99585823-6F6B-44B5-921B-23368066D0B2}|MAUIVERTER\\MAUIVERTER.csproj|solutionrelative:mauiverter\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99585823-6F6B-44B5-921B-23368066D0B2}|MAUIVERTER\\MAUIVERTER.csproj|c:\\users\\reksr\\source\\repos\\mauiverter\\mauiverter\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99585823-6F6B-44B5-921B-23368066D0B2}|MAUIVERTER\\MAUIVERTER.csproj|solutionrelative:mauiverter\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99585823-6F6B-44B5-921B-23368066D0B2}|MAUIVERTER\\MAUIVERTER.csproj|c:\\users\\reksr\\source\\repos\\mauiverter\\mauiverter\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{99585823-6F6B-44B5-921B-23368066D0B2}|MAUIVERTER\\MAUIVERTER.csproj|solutionrelative:mauiverter\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99585823-6F6B-44B5-921B-23368066D0B2}|MAUIVERTER\\MAUIVERTER.csproj|c:\\users\\reksr\\source\\repos\\mauiverter\\mauiverter\\mainpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{99585823-6F6B-44B5-921B-23368066D0B2}|MAUIVERTER\\MAUIVERTER.csproj|solutionrelative:mauiverter\\mainpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99585823-6F6B-44B5-921B-23368066D0B2}|MAUIVERTER\\MAUIVERTER.csproj|c:\\users\\reksr\\source\\repos\\mauiverter\\mauiverter\\resources\\styles\\colors.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{99585823-6F6B-44B5-921B-23368066D0B2}|MAUIVERTER\\MAUIVERTER.csproj|solutionrelative:mauiverter\\resources\\styles\\colors.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99585823-6F6B-44B5-921B-23368066D0B2}|MAUIVERTER\\MAUIVERTER.csproj|c:\\users\\reksr\\source\\repos\\mauiverter\\mauiverter\\mvvm\\viewmodels\\converterviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99585823-6F6B-44B5-921B-23368066D0B2}|MAUIVERTER\\MAUIVERTER.csproj|solutionrelative:mauiverter\\mvvm\\viewmodels\\converterviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99585823-6F6B-44B5-921B-23368066D0B2}|MAUIVERTER\\MAUIVERTER.csproj|c:\\users\\reksr\\source\\repos\\mauiverter\\mauiverter\\mvvm\\viewmodels\\menuviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99585823-6F6B-44B5-921B-23368066D0B2}|MAUIVERTER\\MAUIVERTER.csproj|solutionrelative:mauiverter\\mvvm\\viewmodels\\menuviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\reksr\\source\\repos\\MAUIVERTER\\MAUIVERTER\\MainPage.xaml",
+              "RelativeDocumentMoniker": "MAUIVERTER\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\reksr\\source\\repos\\MAUIVERTER\\MAUIVERTER\\MainPage.xaml",
+              "RelativeToolTip": "MAUIVERTER\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-18T21:52:51.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ConverterView.xaml",
+              "DocumentMoniker": "C:\\Users\\reksr\\source\\repos\\MAUIVERTER\\MAUIVERTER\\MVVM\\Views\\ConverterView.xaml",
+              "RelativeDocumentMoniker": "MAUIVERTER\\MVVM\\Views\\ConverterView.xaml",
+              "ToolTip": "C:\\Users\\reksr\\source\\repos\\MAUIVERTER\\MAUIVERTER\\MVVM\\Views\\ConverterView.xaml",
+              "RelativeToolTip": "MAUIVERTER\\MVVM\\Views\\ConverterView.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-18T20:23:08.103Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MenuView.xaml",
+              "DocumentMoniker": "C:\\Users\\reksr\\source\\repos\\MAUIVERTER\\MAUIVERTER\\MVVM\\Views\\MenuView.xaml",
+              "RelativeDocumentMoniker": "MAUIVERTER\\MVVM\\Views\\MenuView.xaml",
+              "ToolTip": "C:\\Users\\reksr\\source\\repos\\MAUIVERTER\\MAUIVERTER\\MVVM\\Views\\MenuView.xaml",
+              "RelativeToolTip": "MAUIVERTER\\MVVM\\Views\\MenuView.xaml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAABIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-18T20:23:35.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ConverterView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\reksr\\source\\repos\\MAUIVERTER\\MAUIVERTER\\MVVM\\Views\\ConverterView.xaml.cs",
+              "RelativeDocumentMoniker": "MAUIVERTER\\MVVM\\Views\\ConverterView.xaml.cs",
+              "ToolTip": "C:\\Users\\reksr\\source\\repos\\MAUIVERTER\\MAUIVERTER\\MVVM\\Views\\ConverterView.xaml.cs",
+              "RelativeToolTip": "MAUIVERTER\\MVVM\\Views\\ConverterView.xaml.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA1wAMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-18T20:28:52.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MenuView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\reksr\\source\\repos\\MAUIVERTER\\MAUIVERTER\\MVVM\\Views\\MenuView.xaml.cs",
+              "RelativeDocumentMoniker": "MAUIVERTER\\MVVM\\Views\\MenuView.xaml.cs",
+              "ToolTip": "C:\\Users\\reksr\\source\\repos\\MAUIVERTER\\MAUIVERTER\\MVVM\\Views\\MenuView.xaml.cs",
+              "RelativeToolTip": "MAUIVERTER\\MVVM\\Views\\MenuView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-18T20:30:28.543Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppShell.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\reksr\\source\\repos\\MAUIVERTER\\MAUIVERTER\\AppShell.xaml.cs",
+              "RelativeDocumentMoniker": "MAUIVERTER\\AppShell.xaml.cs",
+              "ToolTip": "C:\\Users\\reksr\\source\\repos\\MAUIVERTER\\MAUIVERTER\\AppShell.xaml.cs",
+              "RelativeToolTip": "MAUIVERTER\\AppShell.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-18T21:54:25.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\reksr\\source\\repos\\MAUIVERTER\\MAUIVERTER\\AppShell.xaml",
+              "RelativeDocumentMoniker": "MAUIVERTER\\AppShell.xaml",
+              "ToolTip": "C:\\Users\\reksr\\source\\repos\\MAUIVERTER\\MAUIVERTER\\AppShell.xaml",
+              "RelativeToolTip": "MAUIVERTER\\AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-18T21:54:21.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\reksr\\source\\repos\\MAUIVERTER\\MAUIVERTER\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "MAUIVERTER\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\reksr\\source\\repos\\MAUIVERTER\\MAUIVERTER\\MainPage.xaml.cs",
+              "RelativeToolTip": "MAUIVERTER\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-18T21:53:02.524Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Colors.xaml",
+              "DocumentMoniker": "C:\\Users\\reksr\\source\\repos\\MAUIVERTER\\MAUIVERTER\\Resources\\Styles\\Colors.xaml",
+              "RelativeDocumentMoniker": "MAUIVERTER\\Resources\\Styles\\Colors.xaml",
+              "ToolTip": "C:\\Users\\reksr\\source\\repos\\MAUIVERTER\\MAUIVERTER\\Resources\\Styles\\Colors.xaml",
+              "RelativeToolTip": "MAUIVERTER\\Resources\\Styles\\Colors.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-18T21:53:37.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\reksr\\source\\repos\\MAUIVERTER\\MAUIVERTER\\App.xaml",
+              "RelativeDocumentMoniker": "MAUIVERTER\\App.xaml",
+              "ToolTip": "C:\\Users\\reksr\\source\\repos\\MAUIVERTER\\MAUIVERTER\\App.xaml",
+              "RelativeToolTip": "MAUIVERTER\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-18T21:10:34.235Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\reksr\\source\\repos\\MAUIVERTER\\MAUIVERTER\\App.xaml.cs",
+              "RelativeDocumentMoniker": "MAUIVERTER\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\reksr\\source\\repos\\MAUIVERTER\\MAUIVERTER\\App.xaml.cs",
+              "RelativeToolTip": "MAUIVERTER\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-18T21:06:00.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ConverterViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\reksr\\source\\repos\\MAUIVERTER\\MAUIVERTER\\MVVM\\ViewModels\\ConverterViewModel.cs",
+              "RelativeDocumentMoniker": "MAUIVERTER\\MVVM\\ViewModels\\ConverterViewModel.cs",
+              "ToolTip": "C:\\Users\\reksr\\source\\repos\\MAUIVERTER\\MAUIVERTER\\MVVM\\ViewModels\\ConverterViewModel.cs",
+              "RelativeToolTip": "MAUIVERTER\\MVVM\\ViewModels\\ConverterViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-18T20:23:51.973Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MenuViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\reksr\\source\\repos\\MAUIVERTER\\MAUIVERTER\\MVVM\\ViewModels\\MenuViewModel.cs",
+              "RelativeDocumentMoniker": "MAUIVERTER\\MVVM\\ViewModels\\MenuViewModel.cs",
+              "ToolTip": "C:\\Users\\reksr\\source\\repos\\MAUIVERTER\\MAUIVERTER\\MVVM\\ViewModels\\MenuViewModel.cs",
+              "RelativeToolTip": "MAUIVERTER\\MVVM\\ViewModels\\MenuViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-18T20:24:12.832Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

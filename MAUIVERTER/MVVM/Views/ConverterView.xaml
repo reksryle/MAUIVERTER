@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MAUIVERTER.MVVM.Views.ConverterView"
+             Title="{Binding QuantityName}">
+
+
+    <Grid RowDefinitions="*,*">
+        <Grid BackgroundColor="#FFC96F">
+            <VerticalStackLayout
+                HorizontalOptions="FillAndExpand"
+                VerticalOptions="Center">
+                <Entry
+                    FontSize="90"
+                    FontFamily="whale.ttf"
+                    HorizontalTextAlignment="Center"
+                    Text="{Binding FromValue}"
+                    TextColor="White"
+                    ReturnCommand="{Binding ReturnCommand}"/>
+                <Picker HorizontalTextAlignment="Center"
+                        TextColor="White"
+                        FontFamily="whale.ttf"
+                        FontSize="20"
+                        ItemsSource="{Binding FromMeasures}"
+                        SelectedItem="{Binding CurrentFromMeasure}"
+                        SelectedIndexChanged="Picker_SelectedIndexChanged"/>
+
+            </VerticalStackLayout>
+        </Grid>
+        <Grid Grid.Row="1" BackgroundColor="#E8751A">
+            <VerticalStackLayout
+                HorizontalOptions="FillAndExpand"
+                VerticalOptions="Center">
+                <Label
+                    FontSize="45"
+                    FontFamily="whale.ttf"
+                    HorizontalTextAlignment="Center"
+                    Text="{Binding ToValue, StringFormat='{0:0.##'}"
+                    TextColor="White"/>
+                <Picker HorizontalTextAlignment="Center"
+                        TextColor="white"
+                        FontSize="20"
+                        FontFamily="whale.ttf"
+                        ItemsSource="{Binding ToMeasures}"
+                        SelectedItem="{Binding CurrentToMeasure}"
+                        SelectedIndexChanged="Picker_SelectedIndexChanged"/>
+            </VerticalStackLayout>
+        </Grid>
+
+    </Grid>
+</ContentPage>

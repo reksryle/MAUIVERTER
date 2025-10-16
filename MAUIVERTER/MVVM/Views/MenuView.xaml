@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MAUIVERTER.MVVM.Views.MenuView"
+             Title="MenuView"
+             NavigationPage.HasNavigationBar="False">
+
+
+    <Grid
+        ColumnDefinitions=".33*, .33*, .33*"
+        RowDefinitions=".1*,.3*,.3*,.3*">
+        <Label
+            Grid.ColumnSpan="3"
+            BackgroundColor="#ED3EF7"
+            FontAttributes="Bold"
+            FontSize="30"
+            HorizontalTextAlignment="Center"
+            Text="UNIT CONVERTER"
+            TextColor="#D2FF72"
+            FontFamily="whale.ttf"
+            VerticalTextAlignment="Center"/>
+        <!--#region Information -->
+        <Grid Grid.Row="1"
+              Padding="15"
+              RowDefinitions=".7*, .3*"
+              BackgroundColor="#FF8343">
+            <Grid.GestureRecognizers>
+                <TapGestureRecognizer
+                    Tapped="TapGestureRecognizer_Tapped"/>
+            </Grid.GestureRecognizers>
+            <Image Source="information.png"
+                    Aspect="AspectFill"
+                    HeightRequest="80"
+                    WidthRequest="80">
+            </Image>
+            <Label
+                Grid.Row="1"
+                HorizontalTextAlignment="Center"
+                Text="Information"
+                FontSize="15"
+                TextColor="#FFDA76"
+                FontFamily="whale.ttf"
+                VerticalTextAlignment="Center"/>
+        </Grid>
+        <!--#endregion-->
+        <!--#region Volume -->
+        <Grid Grid.Row="1"
+              Grid.Column="1"
+              Padding="15"
+              RowDefinitions=".7*, .3*"
+              BackgroundColor="#399918">
+            <Grid.GestureRecognizers>
+                <TapGestureRecognizer
+                    Tapped="TapGestureRecognizer_Tapped"/>
+            </Grid.GestureRecognizers>
+            <Image Source="volume.png"
+                   Aspect="AspectFill"
+                   HeightRequest="80"
+                   WidthRequest="80">
+            </Image>
+            <Label
+                Grid.Row="1"
+                HorizontalTextAlignment="Center"
+                Text="Volume"
+                FontSize="15"
+                TextColor="#AF47D2"
+                FontFamily="whale.ttf"
+                VerticalTextAlignment="Center"/>
+        </Grid>
+        <!--#endregion-->
+        <!--#region Length -->
+        <Grid Grid.Row="1"
+              Grid.Column="2"
+              Padding="15"
+              RowDefinitions=".7*, .3*"
+              BackgroundColor="#6DC5D1">
+            <Grid.GestureRecognizers>
+                <TapGestureRecognizer
+                 Tapped="TapGestureRecognizer_Tapped"/>
+            </Grid.GestureRecognizers>
+            <Image Source="length.png"
+                   Aspect="AspectFill"
+                   HeightRequest="80"
+                   WidthRequest="80">
+            </Image>
+            <Label
+                Grid.Row="1"
+                HorizontalTextAlignment="Center"
+                Text="Length"
+                FontSize="15"
+                TextColor="#FC4100"
+                FontFamily="whale.ttf"
+                VerticalTextAlignment="Center"/>
+        </Grid>
+        <!--#endregion-->
+        <!--#region Mass -->
+        <Grid Grid.Row="2"
+              Padding="15"
+              RowDefinitions=".7*, .3*"
+              BackgroundColor="#D20062">
+            <Grid.GestureRecognizers>
+                <TapGestureRecognizer
+                  Tapped="TapGestureRecognizer_Tapped"/>
+            </Grid.GestureRecognizers>
+            <Image Source="mass.png"
+                   Aspect="AspectFill"
+                   HeightRequest="80"
+                   WidthRequest="80">
+            </Image>
+            <Label
+                Grid.Row="1"
+                HorizontalTextAlignment="Center"
+                Text="Mass"
+                FontSize="15"
+                TextColor="#15F5BA"
+                FontFamily="whale.ttf"
+                VerticalTextAlignment="Center"/>
+        </Grid>
+        <!--#endregion-->
+        <!--#region Temperature -->
+        <Grid Grid.Row="2"
+              Grid.Column="1"
+              Padding="15"
+              RowDefinitions=".7*, .3*"
+              BackgroundColor="#9F70FD">
+            <Grid.GestureRecognizers>
+                <TapGestureRecognizer
+               Tapped="TapGestureRecognizer_Tapped"/>
+            </Grid.GestureRecognizers>
+            <Image Source="temperature.png"
+                   Aspect="AspectFill"
+                   HeightRequest="80"
+                   WidthRequest="80">
+            </Image>
+            <Label
+                Grid.Row="1"
+                HorizontalTextAlignment="Center"
+                Text="Temperature"
+                FontSize="15"
+                TextColor="#F6FDC3"
+                FontFamily="whale.ttf"
+                VerticalTextAlignment="Center"/>
+        </Grid>
+        <!--#endregion-->
+        <!--#region Energy -->
+        <Grid Grid.Row="2"
+              Grid.Column="2"
+              Padding="15"
+              RowDefinitions=".7*, .3*"
+              BackgroundColor="#74E291">
+            <Grid.GestureRecognizers>
+                <TapGestureRecognizer
+                 Tapped="TapGestureRecognizer_Tapped"/>
+            </Grid.GestureRecognizers>
+            <Image Source="energy.png"
+                   Aspect="AspectFill"
+                   HeightRequest="80"
+                   WidthRequest="80">
+            </Image>
+            <Label
+                Grid.Row="1"
+                HorizontalTextAlignment="Center"
+                Text="Energy"
+                FontSize="15"
+                TextColor="#FFF100"
+                FontFamily="whale.ttf"
+                VerticalTextAlignment="Center"/>
+        </Grid>
+        <!--#endregion-->
+        <!--#region Area -->
+        <Grid Grid.Row="3"
+              Padding="15"
+              RowDefinitions=".7*, .3*"
+              BackgroundColor="#FFF4B5">
+            <Grid.GestureRecognizers>
+                <TapGestureRecognizer
+                  Tapped="TapGestureRecognizer_Tapped"/>
+            </Grid.GestureRecognizers>
+            <Image Source="area.png"
+                   Aspect="AspectFill"
+                   HeightRequest="80"
+                   WidthRequest="80">
+            </Image>
+            <Label
+                Grid.Row="1"
+                HorizontalTextAlignment="Center"
+                Text="Area"
+                FontSize="15"
+                TextColor="#A66E38"
+                FontFamily="whale.ttf"
+                VerticalTextAlignment="Center"/>
+        </Grid>
+        <!--#endregion-->
+        <!--#region Speed -->
+        <Grid Grid.Row="3"
+              Grid.Column="1"
+              Padding="15"
+              RowDefinitions=".7*, .3*"
+              BackgroundColor="#37AFE1">
+            <Grid.GestureRecognizers>
+                <TapGestureRecognizer
+                 Tapped="TapGestureRecognizer_Tapped"/>
+            </Grid.GestureRecognizers>
+            <Image Source="speed.png"
+                   Aspect="AspectFill"
+                   HeightRequest="80"
+                   WidthRequest="80">
+            </Image>
+            <Label
+                Grid.Row="1"
+                HorizontalTextAlignment="Center"
+                Text="Speed"
+                FontSize="15"
+                TextColor="#FFAD60"
+                FontFamily="whale.ttf"
+                VerticalTextAlignment="Center"/>
+        </Grid>
+        <!--#endregion-->
+        <!--#region Duration -->
+        <Grid Grid.Row="3"
+              Grid.Column="2"
+              Padding="15"
+              RowDefinitions=".7*, .3*"
+              BackgroundColor="#FFE700">
+            <Grid.GestureRecognizers>
+                <TapGestureRecognizer
+                 Tapped="TapGestureRecognizer_Tapped"/>
+            </Grid.GestureRecognizers>
+            <Image Source="duration.png"
+                   Aspect="AspectFill"
+                   HeightRequest="80"
+                   WidthRequest="80">
+            </Image>
+            <Label
+                Grid.Row="1"
+                HorizontalTextAlignment="Center"
+                Text="Duration"
+                FontSize="15"
+                TextColor="#D91656"
+                FontFamily="whale.ttf"
+                VerticalTextAlignment="Center"/>
+        </Grid>
+        <!--#endregion-->
+
+    </Grid>
+</ContentPage>
